@@ -1,0 +1,10 @@
+<div class="course-card">
+    <div class="course-title">
+        {{course.description}}
+    </div>
+    <img [src]="course.iconUrl" alt="Angular course image" class="course-image" />
+    <div class="course-description">
+        {{course.longDescription}}
+    </div>
+    <button (click)="onCourseViewed()">ViewCourse</button>
+</div>

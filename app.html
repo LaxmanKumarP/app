@@ -1,0 +1,12 @@
+      <!-- <h1>Hello, {{ title() }}</h1>
+      <p (click)="onEmojiClicked()"> 🎉</p>
+
+      <input class="demo" (keyup)="onKeyup(titleInput.value)" [value] = "title()" #titleInput /> -->
+      <!-- <h1>{{ rxjsCourse.description }}</h1> -->
+      <div class="courses">
+        
+        <app-course-card [course] = "coreCourse"></app-course-card>
+        <app-course-card [course] = "rxjsCourse"></app-course-card>
+        <app-course-card [course] = "ngrxCourse"></app-course-card>
+      </div>
+<router-outlet />
